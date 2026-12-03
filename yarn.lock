@@ -1675,10 +1675,10 @@
   resolved "https://registry.yarnpkg.com/@langchain/langgraph-checkpoint/-/langgraph-checkpoint-1.2.3.tgz#01e3ca440cd8ab62e3765be312536bf0b4b98e7f"
   integrity sha512-7pjMUAA23SgENm4kyrPACmvjh+hVb/dT9nutYlCWEErhZTPbBZe0KWcuAA62ZU+Xqopu7r/wDNxGjRXCrpYFVA==
 
-"@langchain/langgraph-sdk@~1.16.0":
-  version "1.16.0"
-  resolved "https://registry.yarnpkg.com/@langchain/langgraph-sdk/-/langgraph-sdk-1.16.0.tgz#fa16acb586b1476c2aaf78944646467d96924f89"
-  integrity sha512-E1NZJDHmHxKBqbxGGahNSlvpI8oUo7UKs+Ce4XhGz2tvXRAyQfZeQppVzFkeQsYpueXvFiyMYuyUXz9X98/4+A==
+"@langchain/langgraph-sdk@~1.17.0":
+  version "1.17.0"
+  resolved "https://registry.yarnpkg.com/@langchain/langgraph-sdk/-/langgraph-sdk-1.17.0.tgz#eda9c797f8c606e1adee45e4abc8ebf96256c5e4"
+  integrity sha512-m6fAzU7N5yXyG+9QY3A/92tXiT8KXj2hz2wa0XpC7h6DLg0ynNjaVHeyZPxyAd5ioEw9ylUabreSdE7HrZt5Ag==
   dependencies:
     "@langchain/protocol" "^0.0.21"
     "@types/json-schema" "^7.0.15"
