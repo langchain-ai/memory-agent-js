@@ -1685,16 +1685,6 @@
     p-queue "^9.0.1"
     p-retry "^7.1.1"
 
-"@langchain/langgraph-sdk@~1.17.0":
-  version "1.17.0"
-  resolved "https://registry.yarnpkg.com/@langchain/langgraph-sdk/-/langgraph-sdk-1.17.0.tgz#eda9c797f8c606e1adee45e4abc8ebf96256c5e4"
-  integrity sha512-m6fAzU7N5yXyG+9QY3A/92tXiT8KXj2hz2wa0XpC7h6DLg0ynNjaVHeyZPxyAd5ioEw9ylUabreSdE7HrZt5Ag==
-  dependencies:
-    "@langchain/protocol" "^0.0.21"
-    "@types/json-schema" "^7.0.15"
-    p-queue "^9.0.1"
-    p-retry "^7.1.1"
-
 "@langchain/langgraph@^1.6.1", "@langchain/langgraph@^1.7.3":
   version "1.7.5"
   resolved "https://registry.yarnpkg.com/@langchain/langgraph/-/langgraph-1.7.5.tgz#c27ac95252ba259b981a7ef040c189708d589b7d"
@@ -5469,10 +5459,10 @@ langchain@^1.6.3:
     langsmith ">=0.11.0 <1.0.0"
     zod "^3.25.76 || ^4"
 
-"langsmith@>=0.11.0 <1.0.0", "langsmith@>=0.4.0 <1.0.0", langsmith@^0.11.7:
-  version "0.11.8"
-  resolved "https://registry.yarnpkg.com/langsmith/-/langsmith-0.11.8.tgz#008d8e9bfd8457699edbf9345ce2186b22b41092"
-  integrity sha512-rAskvQCNjwGqwjA9fOJGugZ1vLB66yaivxWGSTA9ldtF9+P00gvXH1DEr0kW798cyUyBlZolFO0kPb//zDNc7w==
+"langsmith@>=0.11.0 <1.0.0", "langsmith@>=0.4.0 <1.0.0", langsmith@^0.14.0:
+  version "0.14.0"
+  resolved "https://registry.yarnpkg.com/langsmith/-/langsmith-0.14.0.tgz#db6f1e5121ef9b5f579e89ef11f9b540959deb3d"
+  integrity sha512-GpOpjx2rfsfKD6A4nnWfG9kxYbLlx9//catR1eCUwW/nMQxj4Mq2OQL7NJO9MQ5ZcGnvgsnUZdxBZLd2JJC1qA==
   dependencies:
     p-queue "6.6.2"
 
