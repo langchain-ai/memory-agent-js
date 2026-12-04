@@ -5459,10 +5459,10 @@ langchain@^1.6.3:
     langsmith ">=0.11.0 <1.0.0"
     zod "^3.25.76 || ^4"
 
-"langsmith@>=0.11.0 <1.0.0", "langsmith@>=0.4.0 <1.0.0", langsmith@^0.14.0:
-  version "0.14.0"
-  resolved "https://registry.yarnpkg.com/langsmith/-/langsmith-0.14.0.tgz#db6f1e5121ef9b5f579e89ef11f9b540959deb3d"
-  integrity sha512-GpOpjx2rfsfKD6A4nnWfG9kxYbLlx9//catR1eCUwW/nMQxj4Mq2OQL7NJO9MQ5ZcGnvgsnUZdxBZLd2JJC1qA==
+"langsmith@>=0.11.0 <1.0.0", "langsmith@>=0.4.0 <1.0.0", langsmith@^0.14.1:
+  version "0.14.1"
+  resolved "https://registry.yarnpkg.com/langsmith/-/langsmith-0.14.1.tgz#4611ff3368dd95c8f8adca581df9305349501d7f"
+  integrity sha512-4nUxh7IuOmQvHpe4Mim6aHsnlLZrQtjozX4moldPu1mpdv6ArrJtXnEOgRTVOJxr+L60O/U+NftRtQ+63fq8hg==
   dependencies:
     p-queue "6.6.2"
 
