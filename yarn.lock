@@ -1663,12 +1663,12 @@
   dependencies:
     "@langchain/google-gauth" "2.3.6"
 
-"@langchain/groq@^1.3.1":
-  version "1.3.1"
-  resolved "https://registry.yarnpkg.com/@langchain/groq/-/groq-1.3.1.tgz#4b2441089ceb677fae272f09881d4f0038aed352"
-  integrity sha512-ImxfGBis4FEHpZdeT6dot6V6l09uBLYm/1BHQ6x3XEQmJFF7aKwbOeSOV5h/h5IeRx+2gaInR+LfyYoqT8satQ==
+"@langchain/groq@^1.3.2":
+  version "1.3.2"
+  resolved "https://registry.yarnpkg.com/@langchain/groq/-/groq-1.3.2.tgz#d83c7e96edb7252a88e0f69e63b7c1d22b022084"
+  integrity sha512-fuIvVQBCp9sbWRFuGHxXYBYVCWXZqbnsCruTN+Z1yerwnOLOHf6/vo7oAuPq6Ocn61r9XxRea6piv3SbT0Ks2w==
   dependencies:
-    groq-sdk "^1.2.1"
+    groq-sdk "^1.6.0"
 
 "@langchain/langgraph-checkpoint@^1.1.5", "@langchain/langgraph-checkpoint@^1.2.3":
   version "1.2.3"
@@ -4463,7 +4463,7 @@ graphemer@^1.4.0:
   resolved "https://registry.yarnpkg.com/graphemer/-/graphemer-1.4.0.tgz#fb2f1d55e0e3a1849aeffc90c4fa0dd53a0e66c6"
   integrity sha512-EtKwoO6kxCL9WO5xipiHTZlSzBm7WLT627TqC/uVRd0HKmq8NXyebnNYxDoBi7wt8eTWrUrKXCOVaFq9x1kgag==
 
-groq-sdk@^1.2.1:
+groq-sdk@^1.6.0:
   version "1.6.0"
   resolved "https://registry.yarnpkg.com/groq-sdk/-/groq-sdk-1.6.0.tgz#6938848229935425e29aa5a9b225b50f4fbc89a9"
   integrity sha512-ggMgo6n84aZdNObgkSbSxWrdAq4wABsViIRb5e4N15bMUtDLZVhqlgZOI7X4TeqdBMdaVUOuUdZxAZIp06u0vw==
