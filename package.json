@@ -16,7 +16,7 @@
     "@smithy/config-resolver": "^4.4.0",
     "convict": "^6.2.5",
     "diff": "^4.0.4",
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "form-data": "^4.0.6",
     "js-yaml": "^3.15.0",
     "jws": "^4.0.1",
@@ -24,10 +24,14 @@
     "picomatch": "^2.3.2",
     "qs": "^6.16.1",
     "uuid": "^11.1.1",
-    "**/@jest/reporters/glob/minimatch": "11.0.1",
-    "**/jest-config/glob/minimatch": "11.0.1",
-    "**/jest-runtime/glob/minimatch": "11.0.1",
-    "**/test-exclude/**/minimatch": "11.0.1"
+    "**/@jest/reporters/glob": "14.0.6",
+    "**/jest-config/glob": "14.0.6",
+    "**/jest-runtime/glob": "14.0.6",
+    "**/test-exclude/glob": "14.0.6",
+    "**/@jest/reporters/glob/minimatch": "11.0.9",
+    "**/jest-config/glob/minimatch": "11.0.9",
+    "**/jest-runtime/glob/minimatch": "11.0.9",
+    "**/test-exclude/**/minimatch": "11.0.9"
   },
   "scripts": {
     "build": "tsc",
