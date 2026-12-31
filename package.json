@@ -28,10 +28,10 @@
     "**/jest-config/glob": "14.0.6",
     "**/jest-runtime/glob": "14.0.6",
     "**/test-exclude/glob": "14.0.6",
-    "**/@jest/reporters/glob/minimatch": "11.0.10",
-    "**/jest-config/glob/minimatch": "11.0.10",
-    "**/jest-runtime/glob/minimatch": "11.0.10",
-    "**/test-exclude/**/minimatch": "11.0.10"
+    "**/@jest/reporters/glob/minimatch": "11.0.25",
+    "**/jest-config/glob/minimatch": "11.0.25",
+    "**/jest-runtime/glob/minimatch": "11.0.25",
+    "**/test-exclude/**/minimatch": "11.0.25"
   },
   "scripts": {
     "build": "tsc",
